@@ -1,0 +1,2 @@
+flag{test_fake_flag}
+A fool will only submit this flag.
